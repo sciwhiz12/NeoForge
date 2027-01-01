@@ -81,10 +81,10 @@ public class ModsButton extends SpriteIconButton {
         return new ModsButton(
                 Button.DEFAULT_HEIGHT,
                 Button.DEFAULT_HEIGHT,
-                Component.translatable("fml.menu.mods"),
+                Component.translatable("neoforge.menu.mods"),
                 new ScaledWidgetSprites(Identifier.fromNamespaceAndPath(NeoForgeMod.MOD_ID, "icon/neo_logo"), 15, 15),
                 _ -> Minecraft.getInstance().gui.setScreen(ModListScreen.create(parentScreen)),
-                Tooltip.create(Component.translatable("fml.menu.mods")),
+                Tooltip.create(Component.translatable("neoforge.menu.mods")),
                 DEFAULT_NARRATION,
                 false);
     }

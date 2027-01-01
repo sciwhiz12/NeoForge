@@ -1,5 +1,4 @@
 {
-  "fml.menu.mods": "Mods",
   "fml.menu.multiplayer.compatible": "Compatible FML modded server\n{0,choice,1#1 mod|1<%1$s mods} present",
   "fml.menu.multiplayer.incompatible": "Incompatible FML modded server",
   "fml.menu.multiplayer.incompatible.extra": "Incompatible FML modded server\n%1$s",
@@ -24,6 +23,8 @@
   "fml.button.open.crashreport": "Open crash report",
   "fml.button.open.mods.folder": "Open Mods Folder",
   "fml.button.continue.launch": "Proceed to main menu",
+
+  "neoforge.menu.mods": "Mods",
 
   "neoforge.screen.mods.button.open_folder": "Open Mods Folder",
   "neoforge.screen.mods.button.sort": "Sort",
