@@ -1,5 +1,4 @@
 {
-  "fml.menu.branding": "%s (%s mods)",
   "fml.menu.notification.title": "Startup Notification",
   "fml.menu.accessdenied.title": "Server Access Denied",
   "fml.menu.accessdenied.message": "Fancy Mod Loader could not connect to this server\nThe server %1$s has forbidden modded access",
@@ -12,6 +11,7 @@
   "fml.button.continue.launch": "Proceed to main menu",
 
   "neoforge.menu.mods": "Mods",
+  "neoforge.menu.branding": "%s (%s mods)",
 
   "neoforge.screen.mods.button.open_folder": "Open Mods Folder",
   "neoforge.screen.mods.button.sort": "Sort",
