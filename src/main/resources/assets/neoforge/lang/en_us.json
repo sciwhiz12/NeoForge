@@ -39,8 +39,8 @@
   "neoforge.mod_mismatch.open.log": "Open Log File",
   "neoforge.mod_mismatch.open.mods_folder": "Open Mods Folder",
 
-  "fml.resources.modresources": "Resources for %1$s mod files",
-  "fml.resources.moddata": "Data for %1$s mod files",
+  "neoforge.resources.mod_resources": "Resources for %1$s mod files",
+  "neoforge.resources.mod_data": "Data for %1$s mod files",
 
   "fml.modloadingissue.feature_flags.file_not_found": "FeatureFlag file {0}, provided by mod {100,modinfo,id}, does not exist",
   "fml.modloadingissue.feature_flags.loading_error": "Failed to load FeatureFlag data at {0} in mod {100,modinfo,id}: {102,exc,msg}",

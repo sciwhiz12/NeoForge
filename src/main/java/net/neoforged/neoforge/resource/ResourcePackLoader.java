@@ -250,7 +250,7 @@ public class ResourcePackLoader {
     private static Pack makePack(PackType packType, ArrayList<Pack> hiddenPacks) {
         final String id = packType == PackType.CLIENT_RESOURCES ? MOD_RESOURCES_ID : MOD_DATA_ID;
         final String name = packType == PackType.CLIENT_RESOURCES ? "Mod Resources" : "Mod Data";
-        final String descriptionKey = packType == PackType.CLIENT_RESOURCES ? "fml.resources.modresources" : "fml.resources.moddata";
+        final String descriptionKey = packType == PackType.CLIENT_RESOURCES ? "neoforge.resources.mod_resources" : "neoforge.resources.mod_data";
         return Pack.readMetaAndCreate(
                 new PackLocationInfo(id, Component.literal(name), PackSource.DEFAULT, Optional.empty()),
                 new EmptyPackResources.EmptyResourcesSupplier(new PackMetadataSection(Component.translatable(descriptionKey, hiddenPacks.size()),
