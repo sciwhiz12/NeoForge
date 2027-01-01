@@ -1,6 +1,4 @@
 {
-  "fml.menu.backupfailed.title": "Backup Failed",
-  "fml.menu.backupfailed.message": "There was an error saving the archive %1$s\nPlease fix the problem and try again",
   "fml.button.open.file": "Open %1$s",
   "fml.button.open.log": "Open log file",
   "fml.button.open.crashreport": "Open crash report",
