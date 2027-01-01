@@ -1,12 +1,12 @@
 {
-  "fml.button.open.file": "Open %1$s",
-  "fml.button.open.log": "Open log file",
-  "fml.button.open.crashreport": "Open crash report",
-  "fml.button.open.mods.folder": "Open Mods Folder",
-  "fml.button.continue.launch": "Proceed to main menu",
-
   "neoforge.menu.mods": "Mods",
   "neoforge.menu.branding": "%s (%s mods)",
+
+  "neoforge.button.open.file": "Open %1$s",
+  "neoforge.button.open.log": "Open log file",
+  "neoforge.button.open.crashreport": "Open crash report",
+  "neoforge.button.open.mods.folder": "Open Mods Folder",
+  "neoforge.button.continue.launch": "Proceed to main menu",
 
   "neoforge.screen.mods.button.open_folder": "Open Mods Folder",
   "neoforge.screen.mods.button.sort": "Sort",

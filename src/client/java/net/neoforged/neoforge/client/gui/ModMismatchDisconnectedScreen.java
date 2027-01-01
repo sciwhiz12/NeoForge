@@ -88,10 +88,10 @@ public class ModMismatchDisconnectedScreen extends Screen {
         int buttonWidth = Math.min(210, this.width / 2 - 20);
         this.addRenderableWidget(CycleButton.onOffBuilder(true)
                 .create(Math.max(this.width / 4 - buttonWidth / 2, listLeft), upperButtonHeight, buttonWidth, 20, Component.translatable("fml.modmismatchscreen.simplifiedview"), (b, v) -> scrollList.toggleSimplifiedView()));
-        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("fml.button.open.file", logFile.getFileName())), button -> Blaze3D.openPath(logFile))
+        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.button.open.file", logFile.getFileName())), button -> Blaze3D.openPath(logFile))
                 .bounds(Math.min(this.width * 3 / 4 - buttonWidth / 2, listLeft + listWidth - buttonWidth), upperButtonHeight, buttonWidth, 20)
                 .build());
-        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("fml.button.open.mods.folder")), button -> Blaze3D.openPath(modsDir))
+        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.button.open.mods.folder")), button -> Blaze3D.openPath(modsDir))
                 .bounds(Math.max(this.width / 4 - buttonWidth / 2, listLeft), lowerButtonHeight, buttonWidth, 20)
                 .build());
         this.addRenderableWidget(Button.builder(Component.translatable("gui.toMenu"), _ -> this.minecraft.gui.setScreen(this.parent))
