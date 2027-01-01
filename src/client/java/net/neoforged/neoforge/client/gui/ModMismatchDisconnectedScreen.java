@@ -87,11 +87,11 @@ public class ModMismatchDisconnectedScreen extends Screen {
 
         int buttonWidth = Math.min(210, this.width / 2 - 20);
         this.addRenderableWidget(CycleButton.onOffBuilder(true)
-                .create(Math.max(this.width / 4 - buttonWidth / 2, listLeft), upperButtonHeight, buttonWidth, 20, Component.translatable("fml.modmismatchscreen.simplifiedview"), (b, v) -> scrollList.toggleSimplifiedView()));
-        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.button.open.file", logFile.getFileName())), button -> Blaze3D.openPath(logFile))
+                .create(Math.max(this.width / 4 - buttonWidth / 2, listLeft), upperButtonHeight, buttonWidth, 20, Component.translatable("neoforge.mod_mismatch.simplified_view"), (b, v) -> scrollList.toggleSimplifiedView()));
+        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.mod_mismatch.open.log", logFile.getFileName())), button -> Blaze3D.openPath(logFile))
                 .bounds(Math.min(this.width * 3 / 4 - buttonWidth / 2, listLeft + listWidth - buttonWidth), upperButtonHeight, buttonWidth, 20)
                 .build());
-        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.button.open.mods.folder")), button -> Blaze3D.openPath(modsDir))
+        this.addRenderableWidget(Button.builder(Component.literal(FMLTranslations.parseMessage("neoforge.mod_mismatch.open.mods_folder")), button -> Blaze3D.openPath(modsDir))
                 .bounds(Math.max(this.width / 4 - buttonWidth / 2, listLeft), lowerButtonHeight, buttonWidth, 20)
                 .build());
         this.addRenderableWidget(Button.builder(Component.translatable("gui.toMenu"), _ -> this.minecraft.gui.setScreen(this.parent))
@@ -128,13 +128,13 @@ public class ModMismatchDisconnectedScreen extends Screen {
             List<Row> rows = new ArrayList<>();
             if (!mergedChannelData.isEmpty()) {
                 //Each table row contains the channel id(s) and the reason for the corresponding channel mismatch.
-                rows.add(new Row(Component.translatable("fml.modmismatchscreen.table.channelname"), Component.translatable("fml.modmismatchscreen.table.reason")));
+                rows.add(new Row(Component.translatable("neoforge.mod_mismatch.table.channel_name"), Component.translatable("neoforge.mod_mismatch.table.reason")));
                 int i = 0;
                 for (Map.Entry<List<Identifier>, Component> channelData : mergedChannelData.entrySet()) {
                     rows.add(new Row(toChannelComponent(channelData.getKey(), i % 2 == 0 ? ChatFormatting.GOLD : ChatFormatting.YELLOW), channelData.getValue().copy()));
                     if (++i == 30 && mergedChannelData.size() > 30) {
                         //If too many mismatched channel entries are present, append a line referencing how to see the full list and stop rendering any more entries
-                        rows.add(new Row(Component.literal(""), Component.translatable("fml.modmismatchscreen.additional", mergedChannelData.size() - i).withStyle(ChatFormatting.ITALIC)));
+                        rows.add(new Row(Component.literal(""), Component.translatable("neoforge.mod_mismatch.additional", mergedChannelData.size() - i).withStyle(ChatFormatting.ITALIC)));
                         break;
                     }
                 }
