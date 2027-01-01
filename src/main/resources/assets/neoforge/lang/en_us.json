@@ -1,6 +1,4 @@
 {
-  "fml.menu.accessdenied.title": "Server Access Denied",
-  "fml.menu.accessdenied.message": "Fancy Mod Loader could not connect to this server\nThe server %1$s has forbidden modded access",
   "fml.menu.backupfailed.title": "Backup Failed",
   "fml.menu.backupfailed.message": "There was an error saving the archive %1$s\nPlease fix the problem and try again",
   "fml.button.open.file": "Open %1$s",
