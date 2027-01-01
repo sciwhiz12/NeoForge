@@ -1,5 +1,4 @@
 {
-  "fml.menu.notification.title": "Startup Notification",
   "fml.menu.accessdenied.title": "Server Access Denied",
   "fml.menu.accessdenied.message": "Fancy Mod Loader could not connect to this server\nThe server %1$s has forbidden modded access",
   "fml.menu.backupfailed.title": "Backup Failed",
